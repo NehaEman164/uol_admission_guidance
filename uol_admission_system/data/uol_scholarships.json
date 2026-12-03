@@ -1,0 +1,709 @@
+{
+  "metadata": {
+    "session": "Fall 2026 / 2026-2027",
+    "last_verified": "2026-12-03",
+    "sources": [
+      "https://uol.edu.pk/wp-content/uploads/2026/06/FA-handbook.pdf",
+      "https://uol.edu.pk/wp-content/uploads/2026/09/Scholarship-Flyer-2.pdf",
+      "https://uol.edu.pk/wp-content/uploads/2025/06/Student-Handbook-2024_compressed.pdf",
+      "https://uol.edu.pk/admissions/",
+      "https://uol.edu.pk/osa/financial-assistance/"
+    ]
+  },
+  "merit_by_department": [
+    {
+      "departments": [
+        "Department of Computer Science & Information Technology",
+        "Department of Software Engineering",
+        "Department of Artificial Intelligence"
+      ],
+      "programs_covered": "BS Computer Science, BS Software Engineering, BS Artificial Intelligence, BS Data Science, BS Cyber Security",
+      "slabs": [
+        {
+          "marks_range": "80% - 84%",
+          "scholarship_percentage": "20%"
+        },
+        {
+          "marks_range": "85% - 89%",
+          "scholarship_percentage": "30%"
+        },
+        {
+          "marks_range": "90% - 94%",
+          "scholarship_percentage": "60%"
+        },
+        {
+          "marks_range": "95% or above",
+          "scholarship_percentage": "75%"
+        },
+        {
+          "marks_range": "Position Holders",
+          "scholarship_percentage": "100%"
+        }
+      ],
+      "note": "Under High Achievers Scholarship (FA-handbook p. 3-4), students with 90%+ in FA/FSc, 3A/A* in A-Levels, 32+ IB points, or 3.5+ CGPA in American High School Diploma are eligible for up to 100% tuition fee waiver across all BS programmes at the time of admission.",
+      "pg_note": "For MS/MPhil in Department of CS & IT (MSCS, MSDS, MSSE): 50% tuition fee scholarship for all admitted students (maintain SGPA >= 3.0 per semester).",
+      "source_url": "https://uol.edu.pk/wp-content/uploads/2026/09/Scholarship-Flyer-2.pdf",
+      "secondary_source_url": "https://uol.edu.pk/wp-content/uploads/2026/06/FA-handbook.pdf"
+    },
+    {
+      "departments": [
+        "Department of Intelligent Systems"
+      ],
+      "programs_covered": "BS Embedded Systems, BS Robotics & Artificial Intelligence, ADP Embedded Systems",
+      "slabs": [
+        {
+          "marks_range": "50% - 64%",
+          "scholarship_percentage": "25%"
+        },
+        {
+          "marks_range": "65% - 69%",
+          "scholarship_percentage": "50%"
+        },
+        {
+          "marks_range": "70% - 74%",
+          "scholarship_percentage": "75%"
+        },
+        {
+          "marks_range": "75% or above",
+          "scholarship_percentage": "100%"
+        }
+      ],
+      "source_url": "https://uol.edu.pk/wp-content/uploads/2026/09/Scholarship-Flyer-2.pdf",
+      "secondary_source_url": "https://uol.edu.pk/wp-content/uploads/2026/06/FA-handbook.pdf"
+    },
+    {
+      "departments": [
+        "Department of Electrical Engineering",
+        "Department of Mechanical Engineering",
+        "Department of Computer Engineering",
+        "Department of Civil Engineering"
+      ],
+      "programs_covered": "BS Electrical Engineering, BS Mechanical Engineering, BS Computer Engineering, BS Civil Engineering",
+      "slabs": [
+        {
+          "marks_range": "70% - 74%",
+          "scholarship_percentage": "20%"
+        },
+        {
+          "marks_range": "75% - 79%",
+          "scholarship_percentage": "30%"
+        },
+        {
+          "marks_range": "80% - 84%",
+          "scholarship_percentage": "50%"
+        },
+        {
+          "marks_range": "85% - 89%",
+          "scholarship_percentage": "60%"
+        },
+        {
+          "marks_range": "90% or above or Position Holders",
+          "scholarship_percentage": "100%"
+        }
+      ],
+      "note": "BS Robotic Construction (Civil Engineering): 50-64% -> 25%, 65-69% -> 50%, 70-74% -> 75%, 75% or above -> 100%. Department of Electrical Engineering alumni in MS/PhD get 25% alumni scholarship.",
+      "source_url": "https://uol.edu.pk/wp-content/uploads/2026/09/Scholarship-Flyer-2.pdf",
+      "secondary_source_url": "https://uol.edu.pk/wp-content/uploads/2026/06/FA-handbook.pdf"
+    },
+    {
+      "departments": [
+        "Department of Technology"
+      ],
+      "programs_covered": "All BS Level Degree Programmes of Department of Technology",
+      "slabs": [
+        {
+          "marks_range": "70% - 74%",
+          "scholarship_percentage": "25%"
+        },
+        {
+          "marks_range": "75% - 79%",
+          "scholarship_percentage": "50%"
+        },
+        {
+          "marks_range": "80% - 84%",
+          "scholarship_percentage": "75%"
+        },
+        {
+          "marks_range": "85% or above or Position Holders",
+          "scholarship_percentage": "100%"
+        }
+      ],
+      "source_url": "https://uol.edu.pk/wp-content/uploads/2026/09/Scholarship-Flyer-2.pdf",
+      "secondary_source_url": "https://uol.edu.pk/wp-content/uploads/2026/06/FA-handbook.pdf"
+    },
+    {
+      "departments": [
+        "Institute of Molecular Biology & Biotechnology",
+        "Department of Physics",
+        "Department of Chemistry",
+        "Department of Environmental Sciences",
+        "School of Pain and Regenerative Medicine"
+      ],
+      "programs_covered": "All BS programmes of IMBB, Physics, Environmental Sciences, Chemistry, and BS Regenerative Sciences",
+      "slabs": [
+        {
+          "marks_range": "50% - 54%",
+          "scholarship_percentage": "20%"
+        },
+        {
+          "marks_range": "55% - 59%",
+          "scholarship_percentage": "30%"
+        },
+        {
+          "marks_range": "60% - 64%",
+          "scholarship_percentage": "40%"
+        },
+        {
+          "marks_range": "65% - 69%",
+          "scholarship_percentage": "45%"
+        },
+        {
+          "marks_range": "70% - 74%",
+          "scholarship_percentage": "50%"
+        },
+        {
+          "marks_range": "75% - 79%",
+          "scholarship_percentage": "75%"
+        },
+        {
+          "marks_range": "80% or above",
+          "scholarship_percentage": "90%"
+        },
+        {
+          "marks_range": "Position Holders",
+          "scholarship_percentage": "100%"
+        }
+      ],
+      "note": "Additional: Orphan students in BS Physics receive 40% tuition fee waiver. Alumni in MPhil Chemistry receive 50%; Faculty of Sciences Alumni in MPhil/PhD Physics, Environmental Sciences, Biotechnology, Molecular Biology, Zoology receive 20% (CGPA 3.00-3.29), 30% (3.30-3.59), or 40% (3.60-4.00).",
+      "source_url": "https://uol.edu.pk/wp-content/uploads/2026/09/Scholarship-Flyer-2.pdf",
+      "secondary_source_url": "https://uol.edu.pk/wp-content/uploads/2026/06/FA-handbook.pdf"
+    },
+    {
+      "departments": [
+        "Department of Mathematics & Statistics"
+      ],
+      "programs_covered": "BS Mathematics, BS Computational Finance, BS Mathematics with Data Science/AI/Computer Science",
+      "slabs": [
+        {
+          "marks_range": "50% - 54%",
+          "scholarship_percentage": "30%"
+        },
+        {
+          "marks_range": "55% - 59%",
+          "scholarship_percentage": "40%"
+        },
+        {
+          "marks_range": "60% - 64%",
+          "scholarship_percentage": "50%"
+        },
+        {
+          "marks_range": "65% - 69%",
+          "scholarship_percentage": "60%"
+        },
+        {
+          "marks_range": "70% - 74%",
+          "scholarship_percentage": "70%"
+        },
+        {
+          "marks_range": "75% - 79%",
+          "scholarship_percentage": "80%"
+        },
+        {
+          "marks_range": "80% or above or Position Holders",
+          "scholarship_percentage": "100%"
+        }
+      ],
+      "source_url": "https://uol.edu.pk/wp-content/uploads/2026/09/Scholarship-Flyer-2.pdf",
+      "secondary_source_url": "https://uol.edu.pk/wp-content/uploads/2026/06/FA-handbook.pdf"
+    },
+    {
+      "departments": [
+        "Lahore Business School",
+        "School of Accountancy & Finance"
+      ],
+      "programs_covered": "BBA, BS Business Analytics, BS HR Analytics with AI, BS FinTech, BS Digital Marketing, BS Supply Chain Management with AI",
+      "slabs": [
+        {
+          "marks_range": "65% - 69%",
+          "scholarship_percentage": "30%"
+        },
+        {
+          "marks_range": "70% - 79%",
+          "scholarship_percentage": "40%"
+        },
+        {
+          "marks_range": "80% - 89%",
+          "scholarship_percentage": "50%"
+        },
+        {
+          "marks_range": "90% or above",
+          "scholarship_percentage": "75%"
+        },
+        {
+          "marks_range": "Position Holders",
+          "scholarship_percentage": "100%"
+        }
+      ],
+      "pg_note": "LBS MPhil/PhD (after 16 yrs): CGPA 3.50-4.0 (86%+) -> 50% (cont. 3.50); 3.30-3.49 (81-85.99%) -> 30% (cont. 3.00); 3.00-3.29 (70-80.99%) -> 20% (cont. 3.00). After 18 yrs: 3.70+ -> 40%; 3.50-3.69 -> 20%. Women Scholarship (MBA only): 30% initial, 50% if CGPA >= 3.50. Alumni 50%, Kinship 20% (1st sem), Employee Kinship 50% (1st sem).",
+      "source_url": "https://uol.edu.pk/wp-content/uploads/2026/09/Scholarship-Flyer-2.pdf",
+      "secondary_source_url": "https://uol.edu.pk/wp-content/uploads/2026/06/FA-handbook.pdf"
+    },
+    {
+      "departments": [
+        "Department of Economics"
+      ],
+      "programs_covered": "BS Economics with Data Analytics, BS Economics with Finance",
+      "slabs": [
+        {
+          "marks_range": "70% - 74%",
+          "scholarship_percentage": "20%"
+        },
+        {
+          "marks_range": "75% - 79%",
+          "scholarship_percentage": "30%"
+        },
+        {
+          "marks_range": "80% - 84%",
+          "scholarship_percentage": "40%"
+        },
+        {
+          "marks_range": "85% - 89%",
+          "scholarship_percentage": "50%"
+        },
+        {
+          "marks_range": "90% or above",
+          "scholarship_percentage": "75%"
+        },
+        {
+          "marks_range": "Position Holders",
+          "scholarship_percentage": "100%"
+        }
+      ],
+      "source_url": "https://uol.edu.pk/wp-content/uploads/2026/09/Scholarship-Flyer-2.pdf",
+      "secondary_source_url": "https://uol.edu.pk/wp-content/uploads/2026/06/FA-handbook.pdf"
+    },
+    {
+      "departments": [
+        "Lahore School of Aviation"
+      ],
+      "programs_covered": "BS Aviation Management, BS Aircraft Maintenance Technology",
+      "slabs": [
+        {
+          "marks_range": "80% - 84%",
+          "scholarship_percentage": "40%"
+        },
+        {
+          "marks_range": "85% - 89%",
+          "scholarship_percentage": "50%"
+        },
+        {
+          "marks_range": "90% or above",
+          "scholarship_percentage": "75%"
+        },
+        {
+          "marks_range": "Position Holders",
+          "scholarship_percentage": "100%"
+        }
+      ],
+      "source_url": "https://uol.edu.pk/wp-content/uploads/2026/09/Scholarship-Flyer-2.pdf",
+      "secondary_source_url": "https://uol.edu.pk/wp-content/uploads/2026/06/FA-handbook.pdf"
+    },
+    {
+      "departments": [
+        "University Institute of Public Health",
+        "Department of Health Professional Technologies",
+        "Department of Rehabilitation Sciences",
+        "Department of Emerging Allied Health Technologies",
+        "Department of Sports Sciences and Physical Education",
+        "University Institute of Food Science & Technology",
+        "Department of Audiology"
+      ],
+      "programs_covered": "4-Year BS Allied Health Technology & Sciences Disciplines",
+      "slabs": [
+        {
+          "marks_range": "80% - 84%",
+          "scholarship_percentage": "40%"
+        },
+        {
+          "marks_range": "85% - 89%",
+          "scholarship_percentage": "50%"
+        },
+        {
+          "marks_range": "90% or above",
+          "scholarship_percentage": "75%"
+        },
+        {
+          "marks_range": "Position Holders",
+          "scholarship_percentage": "100%"
+        }
+      ],
+      "source_url": "https://uol.edu.pk/wp-content/uploads/2026/09/Scholarship-Flyer-2.pdf",
+      "secondary_source_url": "https://uol.edu.pk/wp-content/uploads/2026/06/FA-handbook.pdf"
+    },
+    {
+      "departments": [
+        "University Institute of Physical Therapy",
+        "University Institute of Medical Lab Technology",
+        "University Institute of Radiological Sciences & Medical Imaging Technology",
+        "Department of Optometry & Vision Sciences"
+      ],
+      "programs_covered": "DPT, BSMLT, BSRIT, BVS (Note: BSN Nursing excluded from this flyer slab)",
+      "slabs": [
+        {
+          "marks_range": "90% - 94%",
+          "scholarship_percentage": "50%"
+        },
+        {
+          "marks_range": "95% or above",
+          "scholarship_percentage": "75%"
+        },
+        {
+          "marks_range": "Position Holders",
+          "scholarship_percentage": "100%"
+        }
+      ],
+      "note": "UIPT MPhil UOL Alumni receive 25% scholarship for minimum 2 years.",
+      "source_url": "https://uol.edu.pk/wp-content/uploads/2026/09/Scholarship-Flyer-2.pdf",
+      "secondary_source_url": "https://uol.edu.pk/wp-content/uploads/2026/06/FA-handbook.pdf"
+    },
+    {
+      "departments": [
+        "University Institute of Diet & Nutritional Sciences"
+      ],
+      "programs_covered": "BS Human Nutrition & Dietetics (and MPhil/PhD in FA Handbook)",
+      "slabs": [
+        {
+          "marks_range": "65% - 69.99%",
+          "scholarship_percentage": "15%"
+        },
+        {
+          "marks_range": "70% - 74.99%",
+          "scholarship_percentage": "25%"
+        },
+        {
+          "marks_range": "75% - 79.99%",
+          "scholarship_percentage": "35%"
+        },
+        {
+          "marks_range": "80% - 84.99%",
+          "scholarship_percentage": "40%"
+        },
+        {
+          "marks_range": "85% - 89.99%",
+          "scholarship_percentage": "50%"
+        },
+        {
+          "marks_range": "90% or above or Position Holders",
+          "scholarship_percentage": "100%"
+        }
+      ],
+      "pg_note": "MPhil (after 16 yrs): CGPA 3.00-3.59 -> 15%, 3.60-3.79 -> 25%, 3.80-4.00 -> 35%. Doctorate: CGPA 3.70-3.89 -> 20%, 3.90+ -> 40%. Continuation SGPA: 3.70. UIDNS Alumni: 40% in 1st semester (SGPA 3.70 to continue).",
+      "source_url": "https://uol.edu.pk/wp-content/uploads/2026/09/Scholarship-Flyer-2.pdf",
+      "secondary_source_url": "https://uol.edu.pk/wp-content/uploads/2026/06/FA-handbook.pdf"
+    },
+    {
+      "departments": [
+        "Lahore School of Behavioural Sciences",
+        "School of Integrated Social Sciences",
+        "Department of Islamic Studies",
+        "Department of Education",
+        "Department of Sociology",
+        "Department of Criminology"
+      ],
+      "programs_covered": "BS Applied/Clinical Psychology, BS Sociology, B.Ed, BS Islamic Studies, BS Criminology, BS IR, BS Political Science, BS IDS, BS Governance & Public Policy",
+      "slabs": [
+        {
+          "marks_range": "70% - 74%",
+          "scholarship_percentage": "20%"
+        },
+        {
+          "marks_range": "75% - 79%",
+          "scholarship_percentage": "30%"
+        },
+        {
+          "marks_range": "80% - 84%",
+          "scholarship_percentage": "40%"
+        },
+        {
+          "marks_range": "85% - 89%",
+          "scholarship_percentage": "50%"
+        },
+        {
+          "marks_range": "90% or above",
+          "scholarship_percentage": "75%"
+        },
+        {
+          "marks_range": "Position Holders",
+          "scholarship_percentage": "100%"
+        }
+      ],
+      "note": "Department of Islamic Studies: Eminent Scholarship offers 50% tuition waiver for Madrassah/Dars-e-Nizami (Mumtaz or Jayyad) in BS & MPhil.",
+      "source_url": "https://uol.edu.pk/wp-content/uploads/2026/09/Scholarship-Flyer-2.pdf",
+      "secondary_source_url": "https://uol.edu.pk/wp-content/uploads/2026/06/FA-handbook.pdf"
+    },
+    {
+      "departments": [
+        "School of Architecture"
+      ],
+      "programs_covered": "Bachelor of Architecture (B.Arch), Bachelor of Interior Design",
+      "slabs": [
+        {
+          "marks_range": "60% - 64%",
+          "scholarship_percentage": "15%"
+        },
+        {
+          "marks_range": "65% - 69%",
+          "scholarship_percentage": "20%"
+        },
+        {
+          "marks_range": "70% - 74%",
+          "scholarship_percentage": "25%"
+        },
+        {
+          "marks_range": "75% - 79%",
+          "scholarship_percentage": "30%"
+        },
+        {
+          "marks_range": "80% - 84%",
+          "scholarship_percentage": "40%"
+        },
+        {
+          "marks_range": "85% - 89%",
+          "scholarship_percentage": "50%"
+        },
+        {
+          "marks_range": "90% - 94%",
+          "scholarship_percentage": "60%"
+        },
+        {
+          "marks_range": "95% or above",
+          "scholarship_percentage": "75%"
+        },
+        {
+          "marks_range": "Position Holders",
+          "scholarship_percentage": "100%"
+        }
+      ],
+      "pg_note": "30% Alumni Scholarship for Master of Architecture and Master of Interior Design.",
+      "source_url": "https://uol.edu.pk/wp-content/uploads/2026/09/Scholarship-Flyer-2.pdf",
+      "secondary_source_url": "https://uol.edu.pk/wp-content/uploads/2026/06/FA-handbook.pdf"
+    },
+    {
+      "departments": [
+        "School of Creative Arts",
+        "School of Fashion & Textiles"
+      ],
+      "programs_covered": "BS Media & Mass Communication, BA Film & TV, BS Animation & VFX, BFA Visual Arts, BS Visual Comm. Design, BS Game Design, BS Fashion Design, BS Textile Design",
+      "slabs": [
+        {
+          "marks_range": "60% - 64%",
+          "scholarship_percentage": "15%"
+        },
+        {
+          "marks_range": "65% - 69%",
+          "scholarship_percentage": "20%"
+        },
+        {
+          "marks_range": "70% - 74%",
+          "scholarship_percentage": "25%"
+        },
+        {
+          "marks_range": "75% - 79%",
+          "scholarship_percentage": "30%"
+        },
+        {
+          "marks_range": "80% - 84%",
+          "scholarship_percentage": "40%"
+        },
+        {
+          "marks_range": "85% - 89%",
+          "scholarship_percentage": "50%"
+        },
+        {
+          "marks_range": "90% or above",
+          "scholarship_percentage": "75%"
+        },
+        {
+          "marks_range": "Position Holders",
+          "scholarship_percentage": "100%"
+        }
+      ],
+      "source_url": "https://uol.edu.pk/wp-content/uploads/2026/09/Scholarship-Flyer-2.pdf",
+      "secondary_source_url": "https://uol.edu.pk/wp-content/uploads/2026/06/FA-handbook.pdf"
+    },
+    {
+      "departments": [
+        "Department of Pharmacy"
+      ],
+      "programs_covered": "Doctor of Pharmacy (Pharm-D) & BS Pharmacology & Toxicology",
+      "slabs": [
+        {
+          "marks_range": "Pharm-D: 90% - 94%",
+          "scholarship_percentage": "50%"
+        },
+        {
+          "marks_range": "Pharm-D: 95% or above",
+          "scholarship_percentage": "75%"
+        },
+        {
+          "marks_range": "Pharm-D: Position Holders",
+          "scholarship_percentage": "100%"
+        },
+        {
+          "marks_range": "BS Pharmacology & Toxicology: 80% - 84%",
+          "scholarship_percentage": "40%"
+        },
+        {
+          "marks_range": "BS Pharmacology & Toxicology: 85% - 89%",
+          "scholarship_percentage": "50%"
+        },
+        {
+          "marks_range": "BS Pharmacology & Toxicology: 90% or above",
+          "scholarship_percentage": "75%"
+        },
+        {
+          "marks_range": "BS Pharmacology & Toxicology: Position Holders",
+          "scholarship_percentage": "100%"
+        }
+      ],
+      "pg_note": "MPhil Pharmaceutical Biotechnology: 40% tuition fee scholarship (CGPA >= 3.0 or 60% annual); 50% for UOL Alumni. MPhil/PhD Pharmacy: 20% scholarship (CGPA >= 3.0 or 65% annual); 40% for UOL Alumni.",
+      "source_url": "https://uol.edu.pk/wp-content/uploads/2026/09/Scholarship-Flyer-2.pdf",
+      "secondary_source_url": "https://uol.edu.pk/wp-content/uploads/2026/06/FA-handbook.pdf"
+    },
+    {
+      "departments": [
+        "Department of English Language & Literature"
+      ],
+      "programs_covered": "BS English",
+      "slabs": [
+        {
+          "marks_range": "80% - 84%",
+          "scholarship_percentage": "40%"
+        },
+        {
+          "marks_range": "85% - 89%",
+          "scholarship_percentage": "50%"
+        },
+        {
+          "marks_range": "90% or above",
+          "scholarship_percentage": "75%"
+        },
+        {
+          "marks_range": "Position Holders",
+          "scholarship_percentage": "100%"
+        }
+      ],
+      "source_url": "https://uol.edu.pk/wp-content/uploads/2026/09/Scholarship-Flyer-2.pdf",
+      "secondary_source_url": "https://uol.edu.pk/wp-content/uploads/2026/06/FA-handbook.pdf"
+    },
+    {
+      "departments": [
+        "Department of Urdu"
+      ],
+      "programs_covered": "BS Urdu",
+      "slabs": [
+        {
+          "marks_range": "60% - 64%",
+          "scholarship_percentage": "15%"
+        },
+        {
+          "marks_range": "65% - 69%",
+          "scholarship_percentage": "20%"
+        },
+        {
+          "marks_range": "70% - 74%",
+          "scholarship_percentage": "25%"
+        },
+        {
+          "marks_range": "75% - 79%",
+          "scholarship_percentage": "30%"
+        },
+        {
+          "marks_range": "80% - 84%",
+          "scholarship_percentage": "40%"
+        },
+        {
+          "marks_range": "85% - 89%",
+          "scholarship_percentage": "50%"
+        },
+        {
+          "marks_range": "90% or above",
+          "scholarship_percentage": "75%"
+        },
+        {
+          "marks_range": "Position Holders",
+          "scholarship_percentage": "100%"
+        }
+      ],
+      "source_url": "https://uol.edu.pk/wp-content/uploads/2026/09/Scholarship-Flyer-2.pdf",
+      "secondary_source_url": "https://uol.edu.pk/wp-content/uploads/2026/06/FA-handbook.pdf"
+    }
+  ],
+  "university_wide_policies": {
+    "merit_scholarship_general_rules": {
+      "applies_to": "Tuition fees only (unless explicitly stated otherwise in the scholarship award letter).",
+      "renewal_requirements": "For merit scholarships of 50% or more: maintain CGPA >= 3.50. For scholarships below 50%: maintain CGPA >= 3.00. If CGPA drops below the required limit, the scholarship is reduced to half (or cancelled per policy). Academic Excellence Scholarship (in-degree BS regular students, min batch size 10): 1st Position = 70%, 2nd Position = 50%, 3rd Position = 25% tuition waiver on next semester; students with F grade, repeat courses, frozen semester, withdrawal, or transfer are ineligible.",
+      "high_achievers_bs_policy": "Valid for all BS programmes at the time of admission: FA/FSc 90%+ = 100%; A-Levels: 3A/A* = 100%, 2A/A* = 90%, 1A+2B = 75%; IB Diploma 32+ points = 100%; American High School Diploma CGPA 3.5+ = 100% (National students).",
+      "exclusions": [
+        "Students of University College of Medicine & Dentistry (UCMD) are NOT eligible for any scholarship or financial assistance (FA Handbook p. 46).",
+        "Students admitted under the Self-Finance category are NOT eligible.",
+        "Rusticated, expelled, or de-registered students are NOT eligible.",
+        "Only one internal scholarship may be active at a time."
+      ],
+      "source_url": "https://uol.edu.pk/wp-content/uploads/2026/06/FA-handbook.pdf",
+      "document_title": "UOL Scholarships & Financial Assistance Handbook (2026)",
+      "session": "Fall 2026 / 2026-2027",
+      "last_verified": "2026-12-03"
+    },
+    "sports_scholarship": {
+      "eligibility": "Offered to active UOL students who represent the university in HEC inter-university and external sports competitions. UOL sports teams participate in 35 various games across Pakistan. Students with keen interest and extraordinary performance in any sport can contact the Office of Sports & Culture.",
+      "eligible_sports": "35 various HEC-recognized games within Pakistan (exact sport-by-sport list not itemized in public PDFs; contact Sports Department Ext: 5050).",
+      "required_achievements_and_certificates": "Official information not available. Please contact the UOL Admission Office. (Contact UOL Office of Sports & Culture, Ext: 5050, sports.lhr@sports.uol.edu.pk for trial verification & sports certificate requirements).",
+      "trials_or_selection": "Managed by UOL Office of Sports & Culture / Sports Department (Ext: 5050). Specific trial dates and selection rubrics are not published online.",
+      "scholarship_percentage": "Official information not available. Please contact the UOL Admission Office. (Specific sports scholarship percentages are not published in the 2026 FA Handbook or Student Handbook; contact Sports Department Ext: 5050 / Financial Assistance Office).",
+      "renewal_conditions": "Must remain an active student representing UOL in HEC sports; general UOL scholarship rules apply (no F grades/disciplinary violations; minimum GPA per Financial Assistance policy).",
+      "contact": "Office of Sports & Culture: sports.lhr@sports.uol.edu.pk | Ext: 5050 (UAN: +92 42 111-865-865)",
+      "source_url": "https://uol.edu.pk/wp-content/uploads/2025/06/Student-Handbook-2024_compressed.pdf",
+      "secondary_source_url": "https://uol.edu.pk/UOL-Prospectus-2026-27.pdf",
+      "document_title": "UOL Student Handbook (pp. 17, 45) & UOL Prospectus 2026-27 (p. 187)",
+      "session": "2024-2027 Policy",
+      "last_verified": "2026-12-03"
+    },
+    "need_based_scholarship": {
+      "eligibility": "Open to national and international full-time students of undergraduate & postgraduate programmes demonstrating financial hardship (excluding UCMD and Self-Finance students). Available from the 1st semester.",
+      "family_income_requirement": "No fixed numeric income threshold is officially specified; evaluated case-by-case by the Financial Assistance Committee based on proof of income and family circumstances.",
+      "required_financial_documents": [
+        "Applicant's CNIC/B-Form and Parents' CNICs",
+        "Admission letter or paid fee challan (must deposit at least 50% of tuition fee + registration fee / at least one instalment before applying)",
+        "Most recent academic transcript/result",
+        "Proof of family income (salary slip, bank statement, or income certificate)",
+        "Recent utility bills or rental agreement confirming place of residence",
+        "Medical certificate (if applicable)",
+        "Two passport-sized photographs"
+      ],
+      "application_procedure": [
+        "1. Enroll at UOL and pay at least 50% of tuition and registration fee (or first instalment).",
+        "2. Wait for issuance of SAP ID.",
+        "3. Submit the Financial Assistance Form online via SAP Portal (hub.uol.edu.pk) within the first 3 weeks of classes (applications accepted in 1st semester after SAP ID issuance).",
+        "4. Provide original documents to Financial Assistance Office (OSA, EE1 Building Ground Floor) for verification.",
+        "5. Attend scheduled interview with Financial Assistance Committee (parent/guardian meeting or home visit if deemed necessary)."
+      ],
+      "selection_criteria": "Need assessment, document verification, and mandatory interview by the Financial Assistance Committee. Processing takes 2 to 4 weeks.",
+      "scholarship_amount_or_percentage": "Case-to-case tuition fee waiver or fee instalments determined by the Financial Assistance Committee (numeric percentage varies by need assessment). Orphan students in BS Physics receive a fixed 40% tuition fee waiver.",
+      "applies_to": "Tuition fee only.",
+      "renewal_conditions": "Maintain minimum SGPA of 3.00 or above (or >= 70% marks in annual systems). Cancelled upon semester freeze, degree transfer, semester withdrawal, or disciplinary action (rustication/expulsion/fraud).",
+      "other_financial_assistance": {
+        "disability_financial_assistance": "Valid NADRA disability certificate & CNIC: Category A (Mild) = 30%, Category B (Moderate) = 60%, Category C (Severe) = 100% tuition waiver. Renewal SGPA >= 2.50.",
+        "kinship_scholarship": "10% tuition fee waiver across all UG/PG programmes for currently enrolled siblings (real/adopted) or spouses (20% in 1st sem at LBS). Terminates once kin graduates.",
+        "employee_kinship": "10% to 50% concession based on financial need for children/siblings of UOL employees with >= 1 year service (not applicable to MPhil/PhD or UCMD).",
+        "alumni_scholarship": "10% general PG alumni waiver (higher department-specific waivers: 25% UIPT/EE, 30% Architecture, 40% Pharmacy/UIDNS/Faculty of Sciences up to 40%, 50% LBS/Chemistry/MPhil Pharm Biotech). Maintain CGPA >= 3.00."
+      },
+      "contact": "Financial Assistance Office: financial.assistance@uol.edu.pk | +92 42 111-865-865 Ext: 4116 / 5206",
+      "source_url": "https://uol.edu.pk/wp-content/uploads/2026/06/FA-handbook.pdf",
+      "secondary_source_url": "https://uol.edu.pk/osa/financial-assistance/",
+      "document_title": "UOL Scholarships & Financial Assistance Handbook (2026) & Financial Assistance Portal",
+      "session": "Fall 2026 / 2026-2027",
+      "last_verified": "2026-12-03"
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "generated_date": "2026-12-03",
+  "session": "Fall 2026 / 2026-2027",
+  "total_departments_found": 48,
+  "total_programs_found": 322,
+  "total_admission_criteria_records": 243,
+  "total_semester_fee_records": 1503,
+  "total_fee_program_schedules": 256,
+  "departments_with_complete_admission_info": 46,
+  "departments_with_complete_fee_info": 46,
+  "departments_with_merit_scholarship_info": 43,
+  "departments_with_university_wide_need_and_sports_info": 47,
+  "missing_information_count": 5,
+  "missing_information_summary": [
+    {
+      "department_name": "Department of Information Management",
+      "missing_fields": [
+        "Department-specific Merit Scholarship Slab (High Achievers 90%+ BS policy still applies)"
+      ],
+      "reason": "Not explicitly itemized in department-level Fall 2026 PDFs.",
+      "official_note": "Official information not available. Please contact the UOL Admission Office."
+    },
+    {
+      "department_name": "Lahore School of Nursing",
+      "missing_fields": [
+        "Department-specific Merit Scholarship Slab (High Achievers 90%+ BS policy still applies)"
+      ],
+      "reason": "Not explicitly itemized in department-level Fall 2026 PDFs.",
+      "official_note": "Official information not available. Please contact the UOL Admission Office."
+    },
+    {
+      "department_name": "M.A. Raoof College of Law",
+      "missing_fields": [
+        "Department-specific Merit Scholarship Slab (High Achievers 90%+ BS policy still applies)"
+      ],
+      "reason": "Not explicitly itemized in department-level Fall 2026 PDFs.",
+      "official_note": "Official information not available. Please contact the UOL Admission Office."
+    },
+    {
+      "department_name": "University College of Medicine and Dentistry",
+      "missing_fields": [
+        "Detailed Admission Eligibility PDF",
+        "Semester-wise Fee Structure",
+        "Total Degree Cost"
+      ],
+      "reason": "UCMD publishes MBBS/BDS admissions separately under PM&DC regulations; no Fall 2026 Admission Guide or Fee PDF is linked on https://uol.edu.pk/admissions/.",
+      "official_note": "Official information not available. Please contact the UOL Admission Office."
+    },
+    {
+      "department_name": "Department of International Qualifications",
+      "missing_fields": [
+        "Detailed Admission Eligibility PDF",
+        "Semester-wise Fee Structure",
+        "Merit Scholarship Slab"
+      ],
+      "reason": "IQ (University of Plymouth TNE) does not have a Fall 2026 Admission Guide or Fee PDF on uol.edu.pk/admissions/.",
+      "official_note": "Official information not available. Please contact the UOL Admission Office."
+    }
+  ]
+}

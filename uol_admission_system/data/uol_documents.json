@@ -1,0 +1,94 @@
+{
+  "session": "Fall 2026 / 2026-2027",
+  "last_verified": "2026-12-03",
+  "sources": [
+    {
+      "title": "UOL Official Admissions Portal Guide",
+      "url": "https://uol.edu.pk/admissions/"
+    },
+    {
+      "title": "UOL Prospectus 2026-27 (How To Apply, pp. 181-184)",
+      "url": "https://uol.edu.pk/UOL-Prospectus-2026-27.pdf"
+    },
+    {
+      "title": "UOL Student Handbook (Fee & Refund Policy, p. 14)",
+      "url": "https://uol.edu.pk/wp-content/uploads/2025/06/Student-Handbook-2024_compressed.pdf"
+    }
+  ],
+  "required_documents": {
+    "general_all_applicants": [
+      "Recent passport-sized photographs (blue/white background, digital upload + originals at verification)",
+      "Applicant's CNIC or NADRA Form-B",
+      "Father / Guardian's CNIC copy",
+      "Matric / SSC / O-Level certificate and result card / transcript"
+    ],
+    "undergraduate_applicants": [
+      "Intermediate (FA / FSc / ICS / I.Com / DAE) Part-I / Part-II result card or certificate",
+      "IBCC Equivalence Certificate (mandatory for O-Level, A-Level, IB, American High School, or foreign qualifications)",
+      "HEC Law Admission Test (LAT) result (mandatory for LLB 5-year programme at M.A. Raoof College of Law)",
+      "MDCAT / PMDC requirements where applicable (for UCMD MBBS/BDS)"
+    ],
+    "graduate_postgraduate_applicants": [
+      "16-Year Bachelor's / Master's degree and official transcript (for MS / MPhil / MBA programmes)",
+      "18-Year MS / MPhil degree and official transcript (for PhD programmes)",
+      "HEC equivalence / verification where applicable",
+      "GAT / NTS / Departmental test result if required by the programme"
+    ],
+    "additional_scholarship_documents": [
+      "Merit / High Achievers: Admission letter, fee voucher, verified transcript/equivalence",
+      "Need-Based Aid: Salary slip / bank statement (proof of income), recent utility bills or rental agreement, medical certificate (if applicable)",
+      "Kinship / Alumni / Disability / Eminent: Kin's CNIC & student card, prior UOL degree/transcript, NADRA Disability Certificate, or Madrassah certificate"
+    ],
+    "provisional_admission_notice": "All admissions are provisional. Selected applicants must provide proof of eligibility (original documents) within three weeks of result declaration, otherwise admission will be cancelled."
+  },
+  "admission_application_process": [
+    {
+      "step": 1,
+      "title": "Create an Account on Online Portal",
+      "detail": "Sign up on the UOL Online Admission Portal (https://admissions.uol.edu.pk/). Paper or courier applications are not accepted."
+    },
+    {
+      "step": 2,
+      "title": "Select Programme Category",
+      "detail": "Choose from Degree Programmes, International Degree Programmes, or Certifications & Diplomas."
+    },
+    {
+      "step": 3,
+      "title": "Choose Campus and Degree Programmes",
+      "detail": "Select your campus and desired degree programme(s). Applicants may apply to a maximum of three (3) degree programmes with a single application fee."
+    },
+    {
+      "step": 4,
+      "title": "Fill Out Admission Form & Upload Documents",
+      "detail": "Complete all personal and academic sections and upload scanned copies of transcripts/certificates, CNIC/B-Form, and passport-sized photograph. Keep originals for verification."
+    },
+    {
+      "step": 5,
+      "title": "Pay Application Processing Fee",
+      "detail": "Pay the non-refundable application fee of Rs. 2,500/- online via credit/debit card, or purchase a prospectus/voucher from the UOL campus. Keep the payment receipt safe."
+    },
+    {
+      "step": 6,
+      "title": "Appear in Entrance Test / Interview (If Required)",
+      "detail": "Most programmes require the UOL Entry Test; graduate programmes (MS/MPhil/PhD) require both UOL Entry Test and Interview (or GAT/NTS where specified)."
+    },
+    {
+      "step": 7,
+      "title": "Check Merit List & Accept Offer",
+      "detail": "Wait for the official merit list (https://uol.edu.pk/merit-list/) or selection notification. If selected, follow instructions to accept the admission offer and submit the tuition deposit before the fee deadline."
+    },
+    {
+      "step": 8,
+      "title": "Complete Enrollment & Document Verification",
+      "detail": "Submit original documents for verification within 3 weeks of result declaration, pay remaining semester fees (UOL issues two equal instalment vouchers per semester), and collect your student ID / SAP ID and registration details."
+    }
+  ],
+  "admissions_office_contact": {
+    "address": "1-Km Defence Road, Off Raiwind Road, Near Bhoptian Chowk, Lahore",
+    "hours": "Monday–Friday: 8:00 AM – 5:00 PM | Saturday & Sunday: 9:00 AM – 3:00 PM",
+    "uan": "+92 42 111 865 865 (Admissions Ext: 5256)",
+    "whatsapp": "0325 1865 865",
+    "email": "admissions@uol.edu.pk",
+    "portal_url": "https://admissions.uol.edu.pk/"
+  }
+}

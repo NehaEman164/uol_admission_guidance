@@ -1,0 +1,17 @@
+# Secrets & environment files (never commit API keys)
+.env
+.env.txt
+*.env
+
+# Python cache & artifacts
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
